@@ -36,7 +36,7 @@
   <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" />
   <br>
   <h4>Ferramentas e Plataformas</h4>
-  <img src="https://skillicons.dev/icons?i=linux,maven" />
+  <img src="https://skillicons.dev/icons?i=linux,maven,docker" />
 </div>
 
 ###
