@@ -33,7 +33,7 @@
   <img src="https://skillicons.dev/icons?i=spring,dotnet" />
   <br>
   <h4>Bancos de Dados</h4>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,postgres" />
   <br>
   <h4>Ferramentas e Plataformas</h4>
   <img src="https://skillicons.dev/icons?i=linux,maven,docker" />
